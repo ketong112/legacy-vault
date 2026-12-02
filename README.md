@@ -38,7 +38,7 @@ early or mistaken callback can never release funds. The reactor waits
 | `LegacyReactor` | Reactive Lasna (5318007) | TBD |
 | `LegacyVault` | Ethereum Sepolia (11155111) | TBD |
 
-Sepolia callback proxy: `0xAa14d9Cd0f788Ca23d11805986C1d8bd035D23b4`
+Sepolia callback proxy: `0xc9f36411C9897e7F959D99ffca2a0Ba7ee0D7bDA`
 
 ## Transactions (demo loop)
 

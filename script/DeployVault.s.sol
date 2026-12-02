@@ -9,7 +9,7 @@ import { LegacyVault } from "../src/LegacyVault.sol";
 /// Env: REACTOR (Lasna reactor address), HEIR (heir address).
 /// @dev forge script script/DeployVault.s.sol --rpc-url sepolia --broadcast --private-key $PRIVATE_KEY
 contract DeployVault is Script {
-    address internal constant CALLBACK_PROXY = 0xAa14d9Cd0f788Ca23d11805986C1d8bd035D23b4;
+    address internal constant CALLBACK_PROXY = 0xc9f36411C9897e7F959D99ffca2a0Ba7ee0D7bDA;
     uint256 internal constant THRESHOLD = 90; // demo: 90s inactivity
 
     function run() external returns (address vault) {
