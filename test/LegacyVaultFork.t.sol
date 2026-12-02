@@ -9,7 +9,7 @@ import { LegacyVault } from "../src/LegacyVault.sol";
 /// REAL callback proxy and proves the proxy address carries code + the release
 /// path works end to end (proxy pranked, as the real proxy would call it).
 contract LegacyVaultForkTest is Test {
-    address internal constant PROXY = 0xc9f36411C9897e7F959D99ffca2a0Ba7ee0D7bDA;
+    address internal constant PROXY = 0xAa14d9Cd0f788Ca23d11805986C1d8bd035D23b4;
     address internal constant REACTOR = 0x00000000000000000000000000000000DeaDBeef;
 
     function testForkVaultAgainstRealProxy() public {
